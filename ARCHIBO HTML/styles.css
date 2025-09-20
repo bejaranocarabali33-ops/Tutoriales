@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0 ;
+    box-sizing:border-box ;
+    font-family:Arial, Helvetica, sans-serif ;
+
+}
+body {
+    line-height: 1.6;
+
+}
+header{
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1) ;
+    
+}
+
+nav {
+    display: flex ;
+    justify-content: space-between;
+    align-items:center ;
+    padding: 1rem 2rem ;
+    max-width: 1200px  ;
+    margin: 0 auto;
+
+
+}
+
+.logo {
+    font-size: 1.5rem ;
+    font-weight: bold ;
+    color: gold;
+
+
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem ;
+
+}
+
+.nav-links a {
+    text-decoration: none ;
+    color: goldenrod;
+    font-weight: 200;
+
+}
+
+#hero {
+    padding-top: 2rem ;
+    min-height: 100vh ;
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(fondo.jpg) ;
+    background-size: cover;
+    background-position: center ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center ;
+    text-align: center;
+    color: rgb(255, 193, 38);
+    padding: 0rem ;
+
+}
+
+#hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem ;
+
+}
+
+.cta-button {
+    background-color: aquamarine;
+    color: rgba(122, 37, 37, 0.884);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px ;
+    cursor: pointer;
+    margin-top: 2rem;
+
+}
+
+.cta-button:hover {
+    background-color: gold;
+    color:blanchedalmond
+
+}
+
+#Tutoriales{
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+
+#Tutoriales h2 {
+    text-align: center;
+
+
+}
+
+.tutoriales-grid {
+   display: grid;
+   grid-template-columns: repeat( auto-fit, minmax(300px, 1))
+   
+   
+}
+
+.tutoriales-grid button {
+    background-color: rgb(0, 0, 0);
+    color: rgba(255, 253, 253, 0.986);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px ;
+    cursor: pointer;
+    margin-top: 2rem;
+}
+
+.tutoriales-grid button :hover {
+     background-color: gold;
+    color:blanchedalmond
+
+}
+
+#contacto {
+    background-color: rgb(192, 202, 202);
+    padding: 4rem 2rem;
+
+}
+
+#contacto h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+
+input, textarea {
+    padding: 8rem;
+    border: 1px solid rgb(125, 100, 237);
+    border-radius: 5px;
+
+}
+
+textarea {
+    height:150px ;
+    resize: vertical;
+    
+}
+
+form button {
+     background-color: rgb(0, 0, 0);
+    color: rgba(255, 253, 253, 0.986);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px ;
+    cursor: pointer;
+    margin-top: 2rem;
+}
+
+form button:hover {
+    background-color: rgb(245, 244, 241);
+    color:rgb(0, 0, 0)
+}
+
